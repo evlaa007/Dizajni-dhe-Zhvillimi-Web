@@ -1,0 +1,55 @@
+body{
+    background-color: lightslategray;
+    font-family: Arial;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+.form-box{
+    background-color: white;
+    width: 350px;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 14px 15px papayawhip;
+}
+h1{
+    color: darkblue;
+}
+h2{
+    color: darkgray;
+}
+p {
+    color: gray;
+}
+button{
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: darkblue;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+label{
+    display: block;
+    text-align: left;
+    margin-top: 15px;
+}
+input{
+    width: 100px;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+    border: 1px solid lightgrey;
+    border-radius: 5px;
+
+}
+a{
+    color: darkblue;
+    text-decoration: none;
+    font-weight: bold;
+}
