@@ -1,55 +1,53 @@
-body{
-    background-color: lightslategray;
-    font-family: Arial;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
-    margin: 0;
+ background-color: #f0f4fa;
+   font-family: Arial, Helvetica, sans-serif;
+   display: flex;
+   
+   justify-content: center;
+   align-items: center;
+   margin: 0%;
 }
-.form-box{
+.formbox{
     background-color: white;
     width: 350px;
     padding: 30px;
     border-radius: 10px;
     text-align: center;
-    box-shadow: 0 14px 15px papayawhip;
+    box-shadow: 0 4px 15px #d5deee;
 }
 h1{
-    color: darkblue;
+    color: #164b9b;
 }
 h2{
-    color: darkgray;
+    color: #222;
 }
-p {
-    color: gray;
+p{
+    color: #666;
 }
-button{
-    width: 100%;
-    padding: 12px;
-    margin-top: 20px;
-    background-color: darkblue;
-    color: white;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
 label{
     display: block;
     text-align: left;
     margin-top: 15px;
 }
 input{
-    width: 100px;
+    width: 100%;
     padding: 10px;
     margin-top: 5px;
     box-sizing: border-box;
-    border: 1px solid lightgrey;
+    border: 1px solid #ccc;
     border-radius: 5px;
-
+}
+button{
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #164b9b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
 }
 a{
-    color: darkblue;
+    color: #164b9b;
     text-decoration: none;
     font-weight: bold;
 }
